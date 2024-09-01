@@ -1,0 +1,1 @@
+Gute Übersicht, gerade im Hinblick auf den Report. Aber für die ersten Versuche etwas zu theoretisch. Incl Code: https://github.com/TikhonJelvis/RL-book
