@@ -1,0 +1,1 @@
+Beispiel zu klassischer Strategie für statistischen Arbitrage Handel. Auch interessant: Brim, Andrew, "Deep Reinforcement Learning Pairs Trading" (2019). All Graduate Plan B and other Reports. 1425. 
