@@ -15,7 +15,7 @@ Empirical test of [this paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_
   
 - Remake Ensemble (combination of A2C, DDPG, PPO, ACKTR, SAC, TD3, and TRPO). Remake Ensemble is the other ensemble-based DRL trading agent with the same process as the ensemble strategy. It combines not only A2C, DDPG, and PPO but also Actor–Critic using Kronecker-Factored Trust Region (ACKTR), Soft Actor–Critic (SAC), Twin Delayed DDPG (TD3), and Trust Region Policy Optimization (TRPO). 
 
-<img src="uploads/b5554cd4c33967bd6f5ad2002eafba73/Empirical.png" alt="Empirical" width="600">
+<img src="https://github.com/user-attachments/assets/dfb27dbe-6646-4bdb-b70d-dda511ab92fe" alt="Empirical" width="600">
 
 ### Data
 Dow Jones 30 Stocks (as in [this paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3690996)), KOSPI and JPX through 
