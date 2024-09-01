@@ -18,7 +18,7 @@ Each team member brings unique skills and expertise to the project, ensuring a w
 - [ ] Codes: https://github.com/AI4Finance-Foundation/FinRL/blob/master/examples/Stock_NeurIPS2018_SB3.ipynb
 
 ## Literature overview
-[Tabelle](/Literature-overview)
+[Tabelle](/Literature-Overview)
 
 ## Datasets and APIs
 ### Data preprocessing
