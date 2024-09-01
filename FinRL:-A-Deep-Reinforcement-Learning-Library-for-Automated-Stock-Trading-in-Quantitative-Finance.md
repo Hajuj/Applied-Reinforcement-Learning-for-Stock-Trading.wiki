@@ -1,0 +1,1 @@
+Gute Library von Daten bis zu Backtesting. Aber ob es sich mit unserem Sensitivity Approach kombinieren lässt ist fragwürdig. Die library scheint an vielen Stellen auf andere Libraries zuzugreifen, aber ob man dann die Modelle wie gewünscht zurück bekommt muss man erst testen.
