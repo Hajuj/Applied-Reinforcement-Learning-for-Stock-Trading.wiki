@@ -18,7 +18,7 @@ Each team member brings unique skills and expertise to the project, ensuring a w
 - [ ] Codes: https://github.com/AI4Finance-Foundation/FinRL/blob/master/examples/Stock_NeurIPS2018_SB3.ipynb
 
 ## Literature overview
-[Tabelle](/Literature-Overview)
+[Table](Literature-Overview)
 
 ## Datasets and APIs
 ### Data preprocessing
@@ -31,7 +31,7 @@ To support our research and development, we make use of the following datasets a
 
 ## Alpha Vantage API Key
 
-To access the Alpha Vantage API and retrieve financial data, we will use provided API key "J2KWBMQJTFXBCSEB". 
+To access the Alpha Vantage API and retrieve financial data, we will use provided API key "XXXX". 
 
 ### Code Example: Downloading Data from Alpha Vantage
 
@@ -42,7 +42,7 @@ import numpy as np
 from alpha_vantage.timeseries import TimeSeries
 
 def download_data(config):
-    api_key = 'J2KWBMQJTFXBCSEB'  # Replace with your own Alpha Vantage API key
+    api_key = 'XXXX'  # Replace with your own Alpha Vantage API key
     
     ts = TimeSeries(key=api_key)
     data, meta_data = ts.get_daily_adjusted(config["alpha_vantage"]["symbol"], outputsize=config["alpha_vantage"]["outputsize"])
